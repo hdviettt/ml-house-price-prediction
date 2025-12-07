@@ -1,0 +1,38 @@
+{
+  "Dataset": {
+    "Total_samples": 545,
+    "Training_samples": 348,
+    "Validation_samples": 88,
+    "Test_samples": 109,
+    "Features": 13
+  },
+  "Best_Model": {
+    "Name": "OLS",
+    "Family": "Linear",
+    "Test_R2": 0.6790945788744364,
+    "Test_RMSE": 1200599.9081783604
+  },
+  "Family_Summary": [
+    {
+      "Family": "Linear",
+      "Avg_Test_R2": 0.6782,
+      "Best_Test_R2": 0.6791,
+      "Avg_Test_RMSE": 1202287.7824,
+      "Best_Test_RMSE": 1200599.9082
+    },
+    {
+      "Family": "Neural Network",
+      "Avg_Test_R2": -3.8938,
+      "Best_Test_R2": -0.6919,
+      "Avg_Test_RMSE": 4519717.8301,
+      "Best_Test_RMSE": 2756768.4842
+    },
+    {
+      "Family": "Tree-based",
+      "Avg_Test_R2": 0.562,
+      "Best_Test_R2": 0.6412,
+      "Avg_Test_RMSE": 1397428.891,
+      "Best_Test_RMSE": 1269528.8789
+    }
+  ]
+}
